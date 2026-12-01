@@ -9,6 +9,10 @@ spec:
       app: mine
   template:
     metadata:
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "9123"
+        prometheus.io/path: "/metrics"
       labels:
         app: mine
     spec:

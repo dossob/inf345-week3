@@ -1,7 +1,10 @@
 from flask import Flask, jsonify, request
 import os
 
+from metrics import add_metrics
+
 app = Flask(__name__)
+add_metrics(app)
 
 APP_MESSAGE = os.environ.get("APP_MESSAGE", "Notes API is running")
 API_KEY = os.environ.get("API_KEY", "")
