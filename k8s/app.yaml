@@ -20,7 +20,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: app
-          image: ghcr.io/dossob/inf345-week3:4e60d74cc2b0ef28650dd5c212161854151045a0
+          image: ghcr.io/dossob/inf345-week3:deec9f615b8e164475a3cd4e972df2cc10438c03
           ports:
             - containerPort: 9123
           envFrom:
